@@ -1,66 +1,55 @@
 <!DOCTYPE html>
 <html lang="sv">
 <head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>PC Tech Market – Startsida</title>
-
-
-<!-- Bootstrap CSS -->
-<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
-
-
-<!-- Custom CSS -->
-<link rel="stylesheet" href="styles.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PC Tech Market – Startsida</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="Style.css">
 </head>
 <body>
+    <header id="site-header"></header>
 
-
-<!-- Header (fylls av init.js) -->
-<header id="site-header"></header>
-
-
-<!-- HERO SEKTION -->
-<section class="hero-section text-center text-light d-flex align-items-center">
-<div class="container">
-<h1 class="fw-bold">Välkommen till PC Tech Market</h1>
-<p class="lead">Datorer & komponenter till oslagbara priser</p>
-<a href="products.html" class="btn btn-primary btn-lg mt-3">Utforska produkter</a>
-</div>
+    <section class="bg-primary text-white text-center py-5">
+        <div class="container">
+            <h1 class="fw-bold">Välkommen till PC Tech Market</h1>
+            <p class="lead">Kvalitetskomponenter och datorer till bra priser.</p>
+        </div>
+ </section>
+ <section class="container my-5">
+        <h2 class="text-center mb-4">Populära produkter</h2>
+         <div class="row g-4">
+            <div class="col-md-4">
+                <div class="card p-3">
+                    <img src="amd ryzen 7.jpg" alt="Amd ryzen 7" class="img-fluid mb-2 placeholder-img">
+                    <h2>Amd ryzen 7 </h2>
+                    <p>Kan klara elden ring utan problem.</p>
+                    <a href="Product.html" class="btn btn-primary btn-sm">Se produkt</a>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card p-3">
+                    <img src="kingston ssd.jpg" alt="Kingston ssd 500GB" class="img-fluid mb-2 placeholder-img">
+                    <h2>Kingston ssd 500GB </h2>
+                    <p>Du kan stora allt som du har med denna!.</p>
+                    <a href="Product.html" class="btn btn-primary btn-sm">Se produkt</a>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card p-3">
+                    <img src="grafik kort.jpg" alt="Nvidia grafik kort" class="img-fluid mb-2 placeholder-img">
+                    <h2> Nvida grafik kort</h2>
+                    <p>Bra för fortnite tror jag...</p>
+                    <a href="Product.html" class="btn btn-primary btn-sm">Se produkt</a>
+                </div>
+            </div>
+        </div>
 </section>
 
-
-<!-- POPULÄRA PRODUKTER -->
-<section class="container py-5">
-<h2 class="mb-4 text-center">Populära produkter</h2>
-<div class="row g-4" id="popular-products">
-<!-- Fylls av JavaScript -->
-</div>
-</section>
-
-
-<!-- KAMPANJER -->
-<section class="promo-section py-5 text-center text-light">
-<div class="container">
-<h2 class="mb-3">Kampanjer</h2>
-<p class="mb-4">Upptäck våra bästa deals!</p>
-<a href="products.html" class="btn btn-outline-light btn-lg">Se kampanjer</a>
-</div>
-</section>
-
-
-<!-- FOOTER (fylls av init.js) -->
-<footer id="site-footer" class="mt-5"></footer>
-
-
-
-
-<!-- Bootstrap JS -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
-
-
-<!-- Custom Scripts -->
-<script src="Init.js"></script>
-<script src="Script.js"></script>
+    <footer id="site-footer" class="bg-light text-center py-3"></footer>
+    <script src="navbar.js"></script>
+    <script src="footer.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
 </body>
 </html>
